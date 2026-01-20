@@ -1,0 +1,24 @@
+# Virtual environment
+.venv
+venv/
+env/
+
+# Zone Identifier files (Windows alternate data stream files)
+*:Zone.Identifier
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
